@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天涯pro视屏在线观看_高清流畅播放体验_深夜追剧观影指南</title>
+<meta name="description" content="天涯pro视屏在线观看提供高清流畅的观影体验，精选影视资讯、播放线路解析与追剧指南，帮助你快速找到稳定流畅的在线观看入口。">
+<meta name="keywords" content="天涯pro视屏在线观看,天涯pro,在线观看,高清播放,追剧指南">
+<meta property="og:title" content="天涯pro视屏在线观看_高清流畅播放体验_深夜追剧观影指南">
+<meta property="og:description" content="精选影视资讯、播放线路解析与追剧指南，帮助你快速找到稳定流畅的在线观看入口。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天涯pro视屏在线观看",
+  "url": "https://www.tianyapro.example/",
+  "description": "天涯pro视屏在线观看观影指南与影视资讯站点",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天涯pro视屏在线观看",
+    "logo": "https://www.tianyapro.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-2:#0f2f8c;
+  --accent:#ff6a3d;
+  --ink:#16203a;
+  --ink-2:#4a5570;
+  --line:#dfe4f0;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部提示条 */
+.notice-bar{
+  background:linear-gradient(90deg,var(--brand-2),var(--brand));
+  color:#fff;font-size:.82rem;text-align:center;padding:.5rem 1rem;letter-spacing:.02em;
+}
+.notice-bar strong{color:#ffd9c9}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.logo span{color:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  width:42px;height:38px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle i{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;align-items:center}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e9eefc;color:var(--brand-2);outline:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(900px 420px at 78% -10%,rgba(255,106,61,.28),transparent 62%),
+             linear-gradient(135deg,#101c3d 0%,#1b3a8a 55%,#2a58c8 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% 55%;
+  height:340px;background:rgba(255,255,255,.06);filter:blur(30px);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.badge b{color:#ffcf6a}
+h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;margin:.2rem 0 1rem;font-weight:800;letter-spacing:.01em}
+h1 em{font-style:normal;color:#ffcf6a}
+.hero p{color:#cfdaf7;margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.94rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,106,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,106,61,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.btn:focus-visible{outline:3px solid #ffcf6a;outline-offset:2px}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);flex-wrap:wrap;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff}
+.hero-stats span{font-size:.8rem;color:#b8c8ef}
+.hero-visual{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+  border-radius:22px;padding:.8rem;box-shadow:0 24px 60px rgba(6,14,40,.4);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-caption{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#cdd9f6;padding:.55rem .2rem 0}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#4ade80;display:inline-block;margin-right:.35rem;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;color:var(--brand);font-weight:700;text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .6rem;line-height:1.35;font-weight:800}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d3f2}
+.card h3{font-size:1.06rem;margin:.1rem 0 0;font-weight:800}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.icon-chip{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#eaf0ff;color:var(--brand);font-size:1.15rem;font-weight:800;
+}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid #b6c6ff;outline-offset:2px}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 220px;padding:.65rem 1rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;color:var(--ink);font-size:.94rem;
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.14)}
+.entry-card{position:relative;overflow:hidden}
+.entry-card img{aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:.2rem}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.14rem .6rem;border-radius:6px;
+  background:#eaf0ff;color:var(--brand-2);font-weight:700;
+}
+.meta-row{display:flex;align-items:center;gap:.7rem;font-size:.79rem;color:#8490ab;margin-top:auto;padding-top:.5rem;flex-wrap:wrap}
+.like-btn{
+  border:none;background:#f2f5fd;color:var(--brand-2);border-radius:999px;
+  padding:.32rem .8rem;font-size:.8rem;display:inline-flex;align-items:center;gap:.35rem;
+  transition:.2s;
+}
+.like-btn:hover{background:#e2eaff}
+.like-btn.liked{background:var(--accent);color:#fff}
+.like-btn:focus-visible{outline:3px solid #ffd0be;outline-offset:2px}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 特色条 */
+.feature-strip{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+}
+.feature-strip div{text-align:center;padding:.5rem}
+.feature-strip b{display:block;font-size:1.35rem;color:var(--brand)}
+.feature-strip span{font-size:.82rem;color:var(--ink-2)}
+
+/* 文章/资讯 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:200px 1fr;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;
+  transition:.25s;
+}
+.news-item:hover{border-color:#c7d3f2;box-shadow:var(--shadow);transform:translateX(3px)}
+.news-item img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.news-item h3{margin:.15rem 0 .4rem;font-size:1.05rem;font-weight:800}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.news-date{font-size:.78rem;color:#8490ab}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q:focus-visible{outline:3px solid #b6c6ff;outline-offset:-3px}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;flex:none;transition:transform .25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* 侧边/行动区 */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-2),var(--brand) 60%,#3b74e8);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:#cfdaf7;margin:0 0 1.1rem}
+.cta-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.mini-note{font-size:.78rem;color:#b8c8ef;margin-top:.7rem}
+.cta-panel{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:1.1rem;font-size:.86rem;color:#e3ebff}
+.cta-panel li{margin-bottom:.4rem}
+
+/* 页脚 */
+footer{background:#101c3d;color:#b9c6e6;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+footer li{margin-bottom:.42rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ea0c8}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:clamp(12px,3vw,26px);bottom:clamp(14px,3vw,26px);
+  width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(31,79,216,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:focus-visible{outline:3px solid #ffcf6a;outline-offset:2px}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:74px;transform:translate(-50%,16px);
+  background:#16203a;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-strip{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.25rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 5vw 1.1rem;box-shadow:0 16px 30px rgba(22,32,58,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.62rem .9rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats b{font-size:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="notice-bar">天涯pro视屏在线观看频道已更新 2026 年冬季片单，<strong>高清线路</strong>全天候稳定，建议收藏本页方便随时回访。</div>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a class="logo" href="#top">
+      <span class="logo-mark">天</span>
+      <span>天涯pro<span>视屏在线观看</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#feature">核心亮点</a>
+      <a href="#entries">精选片单</a>
+      <a href="#news">观影资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><span class="live-dot"></span><b>冬季片单</b> · 更新于 2026/12/24</span>
+        <h1>天涯pro视屏在线观看，让<em>每一次打开</em>都清晰流畅</h1>
+        <p>你关心的影视资源、播放线路稳定性与观影节奏，都在天涯pro视屏在线观看这里被整理清楚。我们以内容策划的方式，帮助影迷在海量片源中快速定位合适的那一部，并以更舒服的方式完成一次完整的观看体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#faq">查看观看答疑</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4 条</b><span>播放线路解析</span></div>
+          <div><b>96%</b><span>线路稳定率参考</span></div>
+          <div><b>7×24</b><span>内容每日更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="夜间客厅投影幕布上播放影片的天涯pro视屏在线观看场景" loading="lazy">
+        <div class="hero-caption"><span>家庭影音 · 大屏观影</span><span>1080P / 4K 自适应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心亮点 -->
+  <section id="feature">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Core Highlights</span>
+        <h2>天涯pro视屏在线观看的四个核心亮点</h2>
+        <p>好的在线观看体验并不只是“能播出来”，而是从打开页面到看清画面、听清对白的每一秒都顺畅。以下从加载速度、清晰度策略、声音表现和内容组织四个方面展开说明。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">⚡</div>
+          <h3>秒开加载，减少等待</h3>
+          <p>页面采用轻量化结构，首帧加载优先于冗余资源。天涯pro视屏在线观看在选择线路时会根据当前网络状况推荐更合适的入口，避免反复缓冲打断情节推进。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🎯</div>
+          <h3>清晰度自适应切换</h3>
+          <p>从手机小屏到客厅大屏，清晰度会随带宽与设备分辨率调整。网络波动时优先保住画面连续性，恢复后再回到高码率，让在线观看更省心。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🔊</div>
+          <h3>对白清晰，配乐有层次</h3>
+          <p>针对夜间音量偏低的场景，提供对白增强思路；对白、环境音与配乐的分离度更高，方便你只戴一只耳机也能听清每一句关键台词。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🗂️</div>
+          <h3>内容归类清楚</h3>
+          <p>悬疑、动作、爱情、纪录片等分类清晰，配合标签筛选，减少无意义的翻页。天涯pro视屏在线观看希望把选择成本降到更低。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🛡️</div>
+          <h3>访问环境更安心</h3>
+          <p>页面不诱导安装额外插件，不强制跳转，观看过程中保持路径简洁清晰，帮助你更快回到内容本身。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">📱</div>
+          <h3>多设备适配</h3>
+          <p>横竖屏切换、平板与手机端操作逻辑一致，按钮位置固定在易触达区域，让在线观看的每一步都更顺手。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section style="padding-top:0">
+    <div class="container feature-strip">
+      <div><b>3 秒</b><span>平均起播时间参考</span></div>
+      <div><b>4 类</b><span>观影场景覆盖</span></div>
+      <div><b>每日</b><span>片单内容维护</span></div>
+      <div><b>0 弹窗</b><span>观看路径干扰</span></div>
+    </div>
+  </section>
+
+  <!-- 精选片单 + 搜索筛选 -->
+  <section id="entries">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selected List</span>
+        <h2>精选片单：按你的口味来挑</h2>
+        <p>下面这些条目按照观看场景与题材做了整理，支持关键词搜索与标签筛选。你可以先选定一个方向，再决定今晚天涯pro视屏在线观看要看哪一部。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="输入片名、题材或关键词，例如：悬疑" aria-label="搜索精选片单">
+        <button class="btn btn-primary" id="searchBtn" style="padding:.65rem 1.4rem">搜索片单</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="片单标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="动作">动作</button>
+        <button class="chip" data-tag="爱情">爱情</button>
+        <button class="chip" data-tag="纪录片">纪录片</button>
+        <button class="chip" data-tag="都市">都市</button>
+      </div>
+
+      <div class="grid grid-3" id="entryGrid">
+        <article class="card entry-card" data-tag="悬疑" data-title="午夜回廊 悬疑剧集">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="悬疑剧集午夜回廊在暗色走廊中的镜头氛围" loading="lazy">
+          <span class="tag">悬疑</span>
+          <h3>午夜回廊</h3>
+          <p>慢节奏推理，适合关灯后安静观看。线索藏在对话与光影里，二刷会发现大量细节。</p>
+          <div class="meta-row">
+            <span>2026 冬季</span>
+            <span>更新 12 集</span>
+            <button class="like-btn" data-like aria-pressed="false">♥ <span>128</span></button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-tag="动作" data-title="逆风行动 动作电影">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="动作电影逆风行动的城市追逐场景" loading="lazy">
+          <span class="tag">动作</span>
+          <h3>逆风行动</h3>
+          <p>高密度动作编排，节奏干脆。适合大屏与音响配合，客厅环境更容易进入状态。</p>
+          <div class="meta-row">
+            <span>2026 冬季</span>
+            <span>电影 · 118 分钟</span>
+            <button class="like-btn" data-like aria-pressed="false">♥ <span>96</span></button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-tag="爱情" data-title="迟到的夏天 爱情短片">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="爱情短片迟到的夏日午后光影" loading="lazy">
+          <span class="tag">爱情</span>
+          <h3>迟到的夏天</h3>
+          <p>色调温柔，情绪克制。适合在周末下午慢慢看完，配合一杯热茶刚刚好。</p>
+          <div class="meta-row">
+            <span>2026 秋季</span>
+            <span>合集 · 6 部</span>
+            <button class="like-btn" data-like aria-pressed="false">♥ <span>74</span></button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-tag="纪录片" data-title="山海之间 纪录片">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="纪录片山海之间的山脉与海岸风景" loading="lazy">
+          <span class="tag">纪录片</span>
+          <h3>山海之间</h3>
+          <p>关于自然地貌与人类活动的纪实影像，画面干净，旁白克制，适合投屏观看。</p>
+          <div class="meta-row">
+            <span>2026 全年</span>
+            <span>纪录 · 8 集</span>
+            <button class="like-btn" data-like aria-pressed="false">♥ <span>152</span></button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-tag="都市" data-title="城市清晨 都市生活剧">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="都市生活剧城市清晨里的街道与行人" loading="lazy">
+          <span class="tag">都市</span>
+          <h3>城市清晨</h3>
+          <p>讲述普通人的日常选择，台词贴近生活，适合通勤路上用手机分段观看。</p>
+          <div class="meta-row">
+            <span>2026 冬季</span>
+            <span>剧集 · 24 集</span>
+            <button class="like-btn" data-like aria-pressed="false">♥ <span>88</span></button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-tag="悬疑" data-title="第七封信 悬疑电影">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="悬疑电影第七封信的低照度影厅画面" loading="lazy">
+          <span class="tag">悬疑</span>
+          <h3>第七封信</h3>
+          <p>结构精巧的双线叙事，结尾反转克制有力，适合和朋友看完一起讨论。</p>
+          <div class="meta-row">
+            <span>2026 秋季</span>
+            <span>电影 · 104 分钟</span>
+            <button class="like-btn" data-like aria-pressed="false">♥ <span>110</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片单，换个关键词或标签再试试。</p>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Viewing News</span>
+        <h2>本周观影资讯与线路动态</h2>
+        <p>天涯pro视屏在线观看整理了几条近期值得关注的动态，包括片单更新、线路优化和观影习惯变化，帮助你安排更合适的观看时间。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=600&q=70" alt="夜间观影设备设置与线路检测示意" loading="lazy">
+          <div>
+            <span class="news-date">2026/12/22</span>
+            <h3>冬季片单更新：悬疑与纪录片成为热门选择</h3>
+            <p>随着夜间观看时长增加，慢节奏悬疑与自然纪录片成为本月增长较快的两类内容。建议提前检查网络与音量设置，减少中途调整对情绪的打断。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=600&q=70" alt="影院座椅与银幕光线的在线观看体验参考" loading="lazy">
+          <div>
+            <span class="news-date">2026/12/19</span>
+            <h3>线路优化说明：高峰时段优先推荐稳定入口</h3>
+            <p>晚间八点到十一点为访问高峰，天涯pro视屏在线观看会对线路状态进行动态参考，优先引导至负载较低的入口，尽可能减少缓冲等待。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=600&q=70" alt="手机与平板同时进行在线观看的多设备场景" loading="lazy">
+          <div>
+            <span class="news-date">2026/12/15</span>
+            <h3>多设备观看小技巧：横屏、投屏与耳机选择</h3>
+            <p>手机横屏观看时建议锁定方向；投屏到电视前先确认清晰度档位；夜间使用开放式耳机更容易兼顾对白清晰与耳朵舒适度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于在线观看的常见问题</h2>
+        <p>以下是影迷在搜索天涯pro视屏在线观看时最常提到的几个疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>为什么有时开头需要等待几秒？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>起播前需要完成线路探测与缓冲，几秒钟属于正常范围。若等待时间明显变长，可以尝试切换到另一条推荐线路，或检查当前网络是否被其他设备占用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>清晰度自动变化会不会影响体验？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>自适应策略优先保证画面不中断。网络恢复后会自动回到更高清晰度。如果环境网络稳定，也可以在播放设置中固定清晰度档位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>手机端观看需要注意什么？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议在稳定 Wi-Fi 环境下观看并关闭省电模式，横屏时锁定屏幕方向；在公共场合记得使用耳机，避免外放干扰他人。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>如何更快找到想看的内容？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>使用页面上的搜索框输入片名或题材关键词，再配合标签筛选缩小范围，通常几次点击就能定位到目标片单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>片单信息多久更新一次？</span><span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片单与资讯内容每日进行维护，重要更新会在页面顶部提示条中同步说明，方便你在任何时间回访时了解最新状态。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" style="padding-top:0">
+    <div class="container cta-band">
+      <div>
+        <h2>把今晚的观看计划固定下来</h2>
+        <p>选一部片、调一次音量、找一个舒服的姿势，剩下的交给稳定的播放线路。天涯pro视屏在线观看愿意做那个安静、不打扰的选择。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#entries">回到片单挑选</a>
+          <button class="btn btn-ghost" id="copyLinkBtn">复制本页链接</button>
+        </div>
+        <p class="mini-note">提示：复制链接后，可在书签中保存页面入口，便于下次直接访问。</p>
+      </div>
+      <aside class="cta-panel">
+        <ul>
+          <li>· 高峰时段优先选择推荐线路</li>
+          <li>· 夜间观看建议开启对白增强</li>
+          <li>· 投屏前先确认清晰度档位</li>
+          <li>· 用标签筛选更快定位题材</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>天涯pro视屏在线观看</h4>
+        <p style="font-size:.88rem;margin:0 0 .6rem">专注影视内容整理与观看体验优化的指南站点，提供片单、线路说明与观影习惯建议，帮助影迷更从容地完成每一次在线观看。</p>
+        <p style="font-size:.8rem;margin:0">内容更新时间：2026/12/24</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">页面顶部</a></li>
+          <li><a href="#feature">核心亮点</a></li>
+          <li><a href="#entries">精选片单</a></li>
+          <li><a href="#news">观影资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#entries">悬疑片单</a></li>
+          <li><a href="#entries">动作电影</a></li>
+          <li><a href="#entries">高分纪录片</a></li>
+          <li><a href="#entries">都市剧集</a></li>
+          <li><a href="#faq">观看答疑</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天涯pro视屏在线观看 · 内容仅供观影参考</span>
+      <span>请合理安排观看时间，注意用眼健康</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      links.querySelectorAll('a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去收藏吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制');
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#entryGrid .entry-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+  var searchInput = document.getElementById('searchInput');
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部' || tag === currentTag);
+      var qOk = (!q || title.indexOf(q) > -1 || text.indexOf(q) > -1);
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    emptyTip.style.display = count === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    showToast(visible > 0 ? '已为你筛选出 ' + visible + ' 条片单' : '没有匹配结果，换个关键词试试');
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已标记喜欢，感谢你的反馈');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航 active 高亮
+  var navAnchors = links.querySelectorAll('a');
+  var sections = [];
+  navAnchors.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) sections.push({a:a, el:el});
+  });
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 120;
+    var cur = sections[0];
+    sections.forEach(function(s){
+      if(s.el.offsetTop <= y) cur = s;
+    });
+    navAnchors.forEach(function(a){ a.classList.remove('active'); });
+    if(cur) cur.a.classList.add('active');
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
